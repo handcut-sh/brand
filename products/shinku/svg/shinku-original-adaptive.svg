@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>Shinku</title>
+  <style>
+    .m { fill: #b81128; }
+    .a { fill: #ff6456; }
+    @media (prefers-color-scheme: dark) {
+      .m { fill: #e3243d; }
+      .a { fill: #ff8a7d; }
+    }
+  </style>
+  <path class="m" d="M32 5L40.66 20L21.83 52.62A17 17 0 0 1 17.28 30.5Z"/>
+  <path class="a" d="M42.97 24L46.72 30.5A17 17 0 0 1 25.29 54.62Z"/>
+</svg>
