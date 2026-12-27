@@ -100,4 +100,33 @@ Machine-readable tokens live in [`tokens.json`](tokens.json) and are implemented
 </table>
 
 - [**Shinku 真紅**](https://handcut-sh.github.io/shinku/) — Native disk usage analyzer & cleaner (`handcut-sh/shinku`) · [`svg/`](products/shinku/svg) · [`png/`](products/shinku/png)
-- [**Tenon**](https://handcut-sh.github.io/tenon/) — GPU-accelerated Git client (`handcut-sh/tenon`)
+### Tenon
+
+<table>
+  <tr>
+    <th align="center">Original</th>
+    <th align="center">Monochrome Ink</th>
+    <th align="center">App Tile</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="products/tenon/svg/tenon-original-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="products/tenon/svg/tenon-original-light.svg">
+        <img src="products/tenon/svg/tenon-original-light.svg" width="80" alt="Tenon Original">
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="products/tenon/svg/tenon-mono-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="products/tenon/svg/tenon-mono-light.svg">
+        <img src="products/tenon/svg/tenon-mono-light.svg" width="80" alt="Tenon Monochrome Ink">
+      </picture>
+    </td>
+    <td align="center">
+      <img src="products/tenon/png/tenon-tile-512.png" width="80" alt="Tenon App Tile">
+    </td>
+  </tr>
+</table>
+
+- [**Tenon**](https://handcut-sh.github.io/tenon/) — GPU-accelerated Git client (`handcut-sh/tenon`) · [`svg/`](products/tenon/svg) · [`png/`](products/tenon/png)

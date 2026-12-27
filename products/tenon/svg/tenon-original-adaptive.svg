@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>Tenon</title>
+  <style>
+    .m { fill: #0f7a6f; }
+    .a { fill: #3cc2b0; }
+    @media (prefers-color-scheme: dark) {
+      .m { fill: #1ca394; }
+      .a { fill: #7fdccf; }
+    }
+  </style>
+  <path class="m" d="M6.6 53L32 9L40.08 23L22.77 53Z"/>
+  <path class="a" d="M42.4 27.01L57.4 53H27.39Z"/>
+</svg>
